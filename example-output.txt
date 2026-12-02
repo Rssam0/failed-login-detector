@@ -1,0 +1,11 @@
+read sample-auth.log: 23 failed logins, 3 accepted
+
+== brute force bursts ==
+  203.0.113.50: 6 failures in 2 min (Dec 02 09:14 - 09:16)
+
+== failures then a success (same user + ip) ==
+  user 'hamid' from 198.51.100.23: 4 failures, then accepted at Dec 02 11:06
+    ^ the guessing probably worked, check this account
+
+== slow spread-out guessing ==
+  192.0.2.77: 12 failures over 4.3 hours (users tried: admin, guest, oracle, postgres, root, test, ubuntu, user)
