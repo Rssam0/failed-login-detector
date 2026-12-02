@@ -1,0 +1,30 @@
+# made-up sample auth.log for testing the detector. not from a real machine.
+# IPs are documentation ranges from RFC 5737 (192.0.2.x, 198.51.100.x, 203.0.113.x) so they belong to nobody.
+# (comment lines like this are skipped by the script, real auth.log has no comments)
+Dec  2 06:05:11 vps sshd[1101]: Failed password for invalid user admin from 192.0.2.77 port 40112 ssh2
+Dec  2 06:31:44 vps sshd[1117]: Failed password for invalid user test from 192.0.2.77 port 40198 ssh2
+Dec  2 07:02:19 vps sshd[1140]: Failed password for invalid user oracle from 192.0.2.77 port 41044 ssh2
+Dec  2 07:38:52 vps sshd[1163]: Failed password for invalid user guest from 192.0.2.77 port 41556 ssh2
+Dec  2 08:11:07 vps sshd[1189]: Failed password for invalid user ubuntu from 192.0.2.77 port 42001 ssh2
+Dec  2 08:30:55 vps sshd[1204]: Failed password for hamid from 10.0.0.5 port 53310 ssh2
+Dec  2 08:31:20 vps sshd[1205]: Accepted password for hamid from 10.0.0.5 port 53312 ssh2
+Dec  2 08:44:36 vps sshd[1230]: Failed password for invalid user admin from 192.0.2.77 port 42877 ssh2
+Dec  2 09:14:01 vps sshd[1411]: Failed password for invalid user root from 203.0.113.50 port 51122 ssh2
+Dec  2 09:14:19 vps sshd[1413]: Failed password for invalid user root from 203.0.113.50 port 51140 ssh2
+Dec  2 09:14:38 vps sshd[1415]: Failed password for invalid user admin from 203.0.113.50 port 51161 ssh2
+Dec  2 09:15:02 vps sshd[1418]: Failed password for invalid user admin from 203.0.113.50 port 51188 ssh2
+Dec  2 09:15:44 vps sshd[1422]: Failed password for invalid user root from 203.0.113.50 port 51230 ssh2
+Dec  2 09:16:10 vps sshd[1426]: Failed password for invalid user admin from 203.0.113.50 port 51255 ssh2
+Dec  2 09:17:01 vps CRON[1502]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec  2 09:41:28 vps sshd[1510]: Failed password for invalid user postgres from 192.0.2.77 port 43390 ssh2
+Dec  2 10:09:53 vps sshd[1544]: Failed password for invalid user user from 192.0.2.77 port 44012 ssh2
+Dec  2 10:20:47 vps sshd[1568]: Failed password for invalid user admin from 192.0.2.77 port 44301 ssh2
+Dec  2 10:22:15 vps sshd[1571]: Failed password for invalid user test from 192.0.2.77 port 44322 ssh2
+Dec  2 10:24:40 vps sshd[1579]: Failed password for invalid user root from 192.0.2.77 port 44350 ssh2
+Dec  2 10:26:02 vps sshd[1583]: Failed password for invalid user guest from 192.0.2.77 port 44371 ssh2
+Dec  2 11:02:31 vps sshd[1712]: Failed password for hamid from 198.51.100.23 port 36114 ssh2
+Dec  2 11:03:09 vps sshd[1715]: Failed password for hamid from 198.51.100.23 port 36130 ssh2
+Dec  2 11:04:22 vps sshd[1719]: Failed password for hamid from 198.51.100.23 port 36155 ssh2
+Dec  2 11:05:47 vps sshd[1724]: Failed password for hamid from 198.51.100.23 port 36180 ssh2
+Dec  2 11:06:13 vps sshd[1727]: Accepted password for hamid from 198.51.100.23 port 36199 ssh2
+Dec  2 12:40:18 vps sshd[1901]: Accepted password for hamid from 10.0.0.5 port 54420 ssh2
